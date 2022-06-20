@@ -1,0 +1,46 @@
+package main
+
+import (
+	"fmt"
+	"math"
+)
+
+func max(num1, num2 int) int {
+	var result int
+	if num1 > num2 {
+		result = num1
+	} else {
+		result = num2
+	}
+	return result
+}
+
+// 全局变量
+// Go 语言函数作为实参
+var getSquareRoot = func(x float64) float64 {
+	return math.Sqrt(x)
+}
+
+// 函数返回多个值
+func swap(x, y string) (string, string) {
+
+	/* 使用函数 */
+	fmt.Println(getSquareRoot(9))
+	return y, x
+}
+
+// 函数参数
+
+// 函数如果使用参数，该变量可称为函数的形参。
+
+// 形参就像定义在函数体内的局部变量。
+
+// 调用函数，可以通过两种方式来传递参数：
+
+// 传递类型	描述
+// 值传递	值传递是指在调用函数时将实际参数复制一份传递到函数中，这样在函数中如果对参数进行修改，将不会影响到实际参数。
+// 引用传递	引用传递是指在调用函数时将实际参数的地址传递到函数中，那么在函数中对参数所进行的修改，将影响到实际参数。
+// 默认情况下，Go 语言使用的是值传递，即在调用过程中不会影响到实际参数。
+
+// https://www.runoob.com/go/go-functions.html
+// https://www.runoob.com/go/go-function-closures.html
