@@ -40,6 +40,59 @@ func measure(g geometry) {
 	fmt.Println(g.perim())
 }
 
+type Person struct {
+	name string
+}
+
+func (p *Person) printName() {
+	fmt.Println(p.name)
+}
+
+type SchoolMember struct {
+	name string
+	age  int
+}
+
+func (this SchoolMember) tell() {
+	fmt.Printf("name:\"%s\", age:\"%d\"\n", this.name, this.age)
+}
+
+type Teacher struct {
+	SchoolMember
+	salary int
+}
+
+func (this Teacher) tell() {
+	this.SchoolMember.tell()
+	fmt.Printf("Salary: \"%d\"\n", this.salary)
+}
+
+type Student struct {
+	SchoolMember
+	marks int
+}
+
+func (this Student) tell() {
+	this.SchoolMember.tell()
+	fmt.Printf("Marks: \"%d\"\n", this.marks)
+}
+
+// https://cyent.github.io/golang/method/method_receiver/
+
+type MyStruct struct {
+	x int
+}
+
+func (m MyStruct) Set1() {
+	m.x = 1
+}
+
+func (m *MyStruct) Set2() {
+	m.x = 2
+}
+
+// 因此，若没有涉及性能问题，且method的功能是读，而非写的时候，首选value receiver
+
 func main() {
 	r := rect{width: 3, height: 4}
 	c := circle{radius: 5}
