@@ -47,3 +47,30 @@ func swap(x, y string) (string, string) {
 
 // 函数值(Function values): 函数也是值。他们可以像其他值一样传递，比如，函数值可以作为函数的参数或者返回值。
 // https://cyent.github.io/golang/datatype/funcvalue_main/
+
+func bb(x, y int) int {
+	return x + y
+}
+
+func ccc() {
+	dd := func(x, y int) int {
+		return x - y
+	}
+	fmt.Printf("%T\n", bb)
+	fmt.Printf("%T\n", dd)
+	fmt.Println(dd1(dd))
+
+}
+
+func dd1(i func(int, int) int) int {
+	fmt.Printf("i type: %T\n", i)
+	return i(1, 2)
+}
+
+func adder() func(int) int {
+	sum := 0
+	return func(x int) int {
+		sum += x
+		return sum
+	}
+}
