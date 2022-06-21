@@ -95,6 +95,11 @@ func newnewnew() {
 	fmt.Print(*a)
 }
 
+func ttt() {
+	b := make([]int, 0, 5) // len(b)=0, cap(b)=5
+	fmt.Println(b)
+}
+
 // func main() {
 // 	mapmapmap()
 // 	lenlenlen()

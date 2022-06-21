@@ -44,3 +44,6 @@ func swap(x, y string) (string, string) {
 
 // https://www.runoob.com/go/go-functions.html
 // https://www.runoob.com/go/go-function-closures.html
+
+// 函数值(Function values): 函数也是值。他们可以像其他值一样传递，比如，函数值可以作为函数的参数或者返回值。
+// https://cyent.github.io/golang/datatype/funcvalue_main/
