@@ -95,11 +95,11 @@ func newnewnew() {
 	fmt.Print(*a)
 }
 
-func main() {
-	mapmapmap()
-	lenlenlen()
-	newnewnew()
-	capcapcap()
+// func main() {
+// 	mapmapmap()
+// 	lenlenlen()
+// 	newnewnew()
+// 	capcapcap()
 
-	sliceslice()
-}
+// 	sliceslice()
+// }
