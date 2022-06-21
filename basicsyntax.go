@@ -299,14 +299,14 @@ func forforfor() {
 
 }
 
-func main() {
-	basicsyntex()
-	variabledefine()
-	testConstant()
-	testConstIota()
-	testOperator()
-	testIfElse()
-	ifififi()
-	switchswitch()
-	forforfor()
-}
+// func main() {
+// 	basicsyntex()
+// 	variabledefine()
+// 	testConstant()
+// 	testConstIota()
+// 	testOperator()
+// 	testIfElse()
+// 	ifififi()
+// 	switchswitch()
+// 	forforfor()
+// }
