@@ -105,15 +105,25 @@ func (a *MyStruct1) add() int {
 	return a.X + a.Y
 }
 
+type Adder1 interface {
+	Add(int, int) (int, int)
+}
+
 func main() {
+
+	var i interface{} = 100
+
+	s, ok := i.(MyStruct1)
+	fmt.Println(s, ok)
+	fmt.Printf("%T\n", s)
+
+	f, ok := i.(float64)
+	fmt.Println(f, ok)
+	fmt.Printf("%T\n", f)
+
 	r := rect{width: 3, height: 4}
 	c := circle{radius: 5}
 	r.area()
 	measure(r)
 	measure(c)
-
-	var f Adder
-	s := MyStruct1{3, 4}
-	f = &s // must be a pointer
-	fmt.Println(f.add())
 }
