@@ -93,10 +93,27 @@ func (m *MyStruct) Set2() {
 
 // 因此，若没有涉及性能问题，且method的功能是读，而非写的时候，首选value receiver
 
+type Adder interface {
+	add() int
+}
+
+type MyStruct1 struct {
+	X, Y int
+}
+
+func (a *MyStruct1) add() int {
+	return a.X + a.Y
+}
+
 func main() {
 	r := rect{width: 3, height: 4}
 	c := circle{radius: 5}
 	r.area()
 	measure(r)
 	measure(c)
+
+	var f Adder
+	s := MyStruct1{3, 4}
+	f = &s // must be a pointer
+	fmt.Println(f.add())
 }
