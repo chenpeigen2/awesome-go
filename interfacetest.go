@@ -1,5 +1,10 @@
 package main
 
+import (
+	"fmt"
+	"time"
+)
+
 // "math"
 
 // type geometry interface {
@@ -193,8 +198,6 @@ package main
 // 	fmt.Println(f.add())
 // }
 
-import "fmt"
-
 type Adder interface {
 	Add(int, int) int
 }
@@ -204,12 +207,43 @@ type MyStruct struct {
 }
 
 func (m *MyStruct) Add(a, b int) int {
-	return a + b + m.X + m.Y
+	return a + b
 }
 
-func main() {
-	var a Adder
-	a = &MyStruct{3, 4}
-	res := a.Add(5, 6)
-	fmt.Println(res)
+// func main() {
+// 	var a Adder
+// 	a = &MyStruct{3, 4}
+// 	res := a.Add(5, 6)
+// 	fmt.Println(res)
+// }
+
+func say(s string) {
+	for i := 0; i < 5; i++ {
+		time.Sleep(100 * time.Millisecond)
+		fmt.Println(s)
+	}
 }
+
+// func main() {
+
+// 	go say("world")
+// 	say("hello")
+// 	// pos := func() int { return 1 }
+// 	// fmt.Printf("%v,%T\n", pos, pos)
+
+// 	// var i interface{}
+// 	// i = pos
+// 	// fmt.Printf("%v,%T\n", i, i)
+
+// 	// switch v := i.(type) {
+// 	// case int:
+// 	// 	fmt.Printf("1,%v,%T\n", v, v)
+// 	// case func() int:
+// 	// 	fmt.Printf("2,%v,%T\n", v, v)
+// 	// case func(int) int:
+// 	// 	fmt.Printf("3,%v,%T\n", v, v)
+// 	// default:
+// 	// 	fmt.Printf("4,%v,%T\n", v, v)
+// 	// }
+
+// }
