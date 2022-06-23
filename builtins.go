@@ -95,6 +95,11 @@ func newnewnew() {
 	fmt.Print(*a)
 }
 
+func deferdefer() {
+	defer fmt.Println("world")
+	fmt.Println("hello")
+}
+
 func ttt() {
 	b := make([]int, 0, 5) // len(b)=0, cap(b)=5
 	fmt.Println(b)
