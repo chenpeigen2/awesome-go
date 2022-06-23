@@ -2,6 +2,8 @@ package main
 
 import (
 	"fmt"
+	"io"
+	"os"
 	"reflect"
 )
 
@@ -95,9 +97,35 @@ func newnewnew() {
 	fmt.Print(*a)
 }
 
+// defer 语句会将函数推迟到外层函数返回之后执行。
+// 推迟调用的函数其参数会立即求值，但直到外层函数返回前该函数都不会被调用。
 func deferdefer() {
 	defer fmt.Println("world")
 	fmt.Println("hello")
+
+	fmt.Println("counting")
+
+	for i := 0; i < 10; i++ {
+		defer fmt.Println(i)
+	}
+
+	fmt.Println("done")
+}
+
+func CopyFile(dstName, srcName string) (写入 int64, err error) {
+	src, err := os.Open(srcName)
+	if err != nil {
+		return
+	}
+	defer src.Close()
+
+	dst, err := os.Create(dstName)
+	if err != nil {
+		return
+	}
+	defer dst.Close()
+
+	return io.Copy(dst, src)
 }
 
 func ttt() {
