@@ -7,12 +7,12 @@ func foo(i int, c chan int) {
 	fmt.Println("send:", i)
 }
 
-func main() {
-	c := make(chan int)
-	go foo(0, c)
-	res := <-c
-	fmt.Println("receive:", res)
-}
+// func main() {
+// 	c := make(chan int)
+// 	go foo(0, c)
+// 	res := <-c
+// 	fmt.Println("receive:", res)
+// }
 
 // type Reader interface {
 // 	Read() int
