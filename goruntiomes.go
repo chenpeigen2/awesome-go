@@ -48,6 +48,8 @@ func foo(i int, c chan int) {
 // 	fmt.Printf("%T %v\n", ms.X.Read(), ms.X.Read())
 // }
 
+//https://blog.csdn.net/ce123_zhouwei/article/details/118633387
+
 func see(s string) {
 	//runtime.LockOSThread()
 
