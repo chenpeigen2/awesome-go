@@ -1,10 +1,5 @@
 package main
 
-import (
-	"fmt"
-	"time"
-)
-
 // "math"
 
 // type geometry interface {
@@ -216,13 +211,6 @@ func (m *MyStruct) Add(a, b int) int {
 // 	res := a.Add(5, 6)
 // 	fmt.Println(res)
 // }
-
-func say(s string) {
-	for i := 0; i < 5; i++ {
-		time.Sleep(100 * time.Millisecond)
-		fmt.Println(s)
-	}
-}
 
 // func main() {
 
