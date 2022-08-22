@@ -86,8 +86,8 @@ var ( // 这种因式分解关键字的写法一般用于声明全局变量
 var c, d int = 1, 2
 var e, f = 123, "hello"
 
-//这种不带声明格式的只能在函数体中出现
-//g, h := 123, "hello"
+// 这种不带声明格式的只能在函数体中出现
+// g, h := 123, "hello"
 // 简短形式，使用 := 赋值操作符
 func variabledefine() {
 	g, h := 123, "hello"
@@ -305,6 +305,15 @@ func forforfor() {
 	for i, v := range pow {
 		fmt.Printf("2**%d = %d\n", i, v)
 	}
+}
+
+// 不再纠结于 i++ 和 ++i
+// 在Go语言中，自增操作符不再是一个操作符，而是一个语句
+func plusplus() {
+	var a, b int
+	a++
+	b++
+	fmt.Println(a, b)
 }
 
 // func main() {
