@@ -7,6 +7,10 @@ func main() {
 	for i := 0; i < 5; i++ {
 		fun(i)
 	}
+
+	prvKey, pubKey := generateKeys()
+	fmt.Println(string(prvKey))
+	fmt.Println(string(pubKey))
 }
 
 func fun(p int) {
